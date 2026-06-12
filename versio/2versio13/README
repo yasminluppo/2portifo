@@ -1,0 +1,14 @@
+O que é uma pipeline em um processo de desenvolvimento de software?
+Uma pipeline é uma sequência de etapas automatizadas que o código passa desde o desenvolvimento até a entrega. Ela pode incluir testes, validações e implantação, ajudando a garantir que o software funcione corretamente antes de ser disponibilizado.
+
+Qual é a diferença entre polling e webhook?
+No polling, o sistema consulta outro sistema repetidamente para verificar se existe alguma novidade. Já no webhook, o próprio sistema envia uma notificação automaticamente quando um evento acontece, sem a necessidade de consultas constantes.
+
+Quais são as três partes principais de um webhook?
+As três partes principais são: o evento que dispara a notificação, a URL de destino que receberá a mensagem e o payload, que contém os dados enviados sobre o evento ocorrido.
+
+Por que é importante usar um secret e uma assinatura HMAC em webhooks?
+O secret e a assinatura HMAC ajudam a garantir a segurança do webhook. Eles permitem verificar se a mensagem realmente foi enviada pela fonte confiável e se os dados não foram alterados durante a transmissão.
+
+Por que uma mensagem como “ERRO! Build quebrado” é menos útil do que uma mensagem que informa serviço, autor, commit e link dos logs?
+Porque a mensagem detalhada fornece informações suficientes para identificar rapidamente o problema, saber quem realizou a alteração, qual commit causou o erro e onde encontrar mais detalhes nos logs. Isso facilita a análise e a correção do problema.

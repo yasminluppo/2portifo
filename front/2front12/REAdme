@@ -1,0 +1,15 @@
+1. Qual era o problema inicial da aplicação?
+
+A página travava e ficava pesada porque tentava carregar todo mundo ao mesmo tempo.
+
+2. Qual otimização foi aplicada?
+
+Foi usado React.memo, react-window e loading="lazy" na imagem.
+
+3. O que mudou depois da otimização?
+
+A página ficou rápida e leve: a lista só renderiza o que está na tela e as imagens só baixam sob demanda.
+
+4. Qual print comprova a melhoria?
+
+O Print 3, que mostra a aplicação otimizada e o resultado final.

@@ -1,0 +1,27 @@
+Questionário da Semana 12 – BACKEND(CADERNO) 
+
+Responda às questões abaixo com base nos temas estudados: 
+1-O que são containers e por que eles ajudam no desenvolvimento de aplicações? 
+2-Qual é a diferença entre integração contínua e deploy contínuo? 
+3-O que é um pipeline de CI/CD? 
+4-Por que os testes automatizados são importantes antes do deploy? 
+5-O que é monitoramento pós-deploy? 
+6-Qual é a função do Prometheus? 
+7-Qual é a função do Grafana? 
+8-Cite três métricas importantes para monitorar uma aplicação. 
+9-Cite dois exemplos de alertas que poderiam ser configurados em uma aplicação. 
+10-Explique por que a visualização em tempo real ajuda a equipe a tomar decisões mais rapidamente. 
+
+resposta
+
+1- Containers são ambientes isolados que empacotam uma aplicação junto com todas as suas dependências. Eles ajudam porque garantem que o software funcione da mesma forma em diferentes ambientes, facilitando o desenvolvimento, os testes e a implantação.
+2- Integração Contínua (CI): processo de integrar frequentemente alterações de código em um repositório, executando testes automáticos para verificar se tudo funciona corretamente.
+Deploy Contínuo (CD): processo de enviar automaticamente as alterações aprovadas para o ambiente de produção, sem intervenção manual.
+3-É uma sequência automatizada de etapas que inclui compilação, testes, validações e implantação de uma aplicação, garantindo entregas rápidas e seguras.
+4- Porque ajudam a identificar erros rapidamente, garantem a qualidade do software e reduzem o risco de problemas no ambiente de produção.
+5-É o acompanhamento contínuo de uma aplicação após sua implantação para verificar desempenho, disponibilidade e possíveis falhas.
+6-O Prometheus é uma ferramenta de monitoramento que coleta, armazena e consulta métricas de sistemas e aplicações.
+7-O Grafana é uma ferramenta de visualização de dados que cria dashboards e gráficos para analisar métricas coletadas por ferramentas como o Prometheus.
+8- Uso de CPU,Uso de memória e Tempo de resposta das requisições.
+9-CPU acima de 90% por um período determinado e Aplicação fora do ar ou indisponível.
+10-A visualização em tempo real permite identificar problemas imediatamente, acompanhar o desempenho da aplicação e agir rapidamente para corrigir falhas, reduzindo impactos para os usuários.

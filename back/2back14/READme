@@ -1,0 +1,34 @@
+Respostas das perguntas de apoio
+1-Qual é a função dos microsserviços em um sistema grande?
+
+Dividir o sistema em partes menores, facilitando manutenção, escalabilidade e desenvolvimento.
+
+2-Qual é a diferença entre API externa e webhook?
+
+A API externa é consultada pelo sistema quando necessário. O webhook envia informações automaticamente quando ocorre um evento.
+
+3-Por que a mensageria evita sobrecarga no sistema principal?
+
+Porque tarefas demoradas são colocadas em filas e processadas depois, sem bloquear o usuário.
+
+4-Quando faz mais sentido usar RabbitMQ? E quando Kafka pode ser mais indicado?
+
+RabbitMQ: filas de tarefas e notificações.
+
+Kafka: grande volume de eventos em tempo real, como registros de acessos e compras.
+
+5-Por que armazenar imagens na nuvem pode melhorar a escalabilidade?
+
+Porque reduz a carga dos servidores da aplicação e facilita o acesso aos arquivos.
+
+6-Como o Kubernetes ajuda quando um serviço falha?
+
+Ele reinicia automaticamente o serviço e pode criar novas instâncias para manter a disponibilidade.
+
+7-O que Prometheus e Grafana poderiam mostrar em um painel de monitoramento?
+
+Uso de CPU, memória, tempo de resposta, quantidade de erros e disponibilidade dos serviços.
+
+Como todas essas tecnologias trabalham juntas em um e-commerce?
+
+Os microsserviços executam funções específicas, usam APIs externas para pagamentos, recebem webhooks com atualizações, processam tarefas por filas (RabbitMQ/Kafka), armazenam arquivos na nuvem, são gerenciados pelo Kubernetes e monitorados pelo Prometheus e Grafana. Isso torna o sistema escalável, confiável e eficiente.
